@@ -1,0 +1,14 @@
+# Cells are the rollout and rollback unit. Each cell is an isolated copy of the
+# stack serving its own share of customers. The edge assigns every request to a
+# cell and passes it on in the X-Cell header.
+#
+# services: which version of each service is live in the cell.
+cells:
+  cell-1:
+    customers: 5%
+    services:
+      statements: 1.4.2
+  cell-2:
+    customers: 95%
+    services:
+      statements: 1.4.2
